@@ -1,172 +1,77 @@
-<h1 align="center">
-Hi 
-<img src="https://camo.githubusercontent.com/33fa1ecbfc674cb894fee42114ce8034fc32529090afc1ef7ef03b2d45c87271/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f6876524a434c467a6361737252346961377a2f67697068792e676966" data-canonical-src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" style="max-width: 100%; display: inline-block; height: 32px;" data-target="animated-image.originalImage"> 
-I'm Shariq Shahid
-</h1>
+# Hey, I'm Shariq Shahid
 
-<h3 align="center">
-Senior Full Stack Developer | React • Next.js • React Native • Node.js
-</h3>
+**Senior Full Stack AI Developer** building production AI products and scalable web apps for 8+ years.  
+I turn messy problems into clean systems — LLM pipelines, multi-tenant SaaS, telehealth platforms, and everything in between.
 
-<p align="center">
-Full Stack Developer with 7+ years of experience building scalable web and mobile applications.
-Focused on clean architecture, performance, and reliable production systems.
-</p>
+[![Portfolio](https://img.shields.io/badge/shariqshahid.com-000?style=for-the-badge&logo=vercel&logoColor=white)](https://shariqshahid.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shariq-shahid)
+[![Stack Overflow](https://img.shields.io/badge/Stack%20Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/21172030/shariq-shahid)
 
 ---
 
-## 👨‍💻 About Me
+### What I'm building now
 
-I'm a Full Stack Developer with strong experience in modern JavaScript technologies.
-
-I specialize in building fast, scalable applications using React, Next.js, React Native and Node.js.
-
-Most of my work involves building production systems, improving performance, and solving real-world problems — not just writing code.
-
-I enjoy working on products where I can take ownership and make technical decisions that improve long-term stability.
+Shipping AI-powered SaaS at **Sleekhive Technologies** — RAG pipelines, LLM integrations (OpenAI + Claude), and full-stack products with real users and real compliance constraints.
 
 ---
 
-## 🚀 Tech Stack
+### Tech Stack
 
-<p align="center">
+**Frontend**
 
-### Frontend
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,bootstrap,jquery" />
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 
-### Backend
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,mongodb,mysql" />
+**Backend**
 
-### Mobile
-<img src="https://skillicons.dev/icons?i=react" /> React Native • Expo
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000?style=flat-square&logo=express&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
 
-### Tools
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,vscode" />
+**AI / ML**
 
-</p>
-
----
-
-## 💼 Experience
-
-### Senior Full Stack Developer  
-**Sleekhive Technologies**  
-2021 – Present
-
-- Built 100+ production web applications
-- Developed React Native mobile apps
-- Built backend APIs with Node.js
-- Improved performance and stability
-- Mentored junior developers
-- Code reviews and architecture decisions
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 
 ---
 
-### Frontend Developer  
-**ACE Digitals**  
-2019 – 2021
+### Featured Projects
 
-- Developed React and Next.js applications
-- Built reusable UI components
-- Converted Figma designs to code
-- Performance optimization
-- Responsive UI implementation
+| Project | What it does | Stack |
+|---------|-------------|-------|
+| **[MD Consult Now](https://mdconsultnow.com)** | HIPAA-compliant telehealth — video visits, booking, patient dashboards | Next.js, Node.js, MongoDB |
+| **[Zaio.io](https://www.zaio.io)** | Africa's top coding education platform | React, Next.js, Node.js |
+| **[Vision 2 Eye](https://vision2eye-sandy.vercel.app)** | Eyewear eCommerce with virtual try-on | React, Next.js, MongoDB |
+| **[LongLive](https://longliveapp.com)** | Health & wellness platform — mental, physical, overall well-being | React, Next.js, Node.js |
+| **[Shop Sigvaris](https://www.shopsigvaris.com)** | Medical compression hosiery eCommerce with sizing tools | Shopify, Liquid, JS |
+| **[Shadowbey](https://shadowbey.com)** | Startup product development — websites and apps | Next.js, React Native, Node.js |
 
----
-
-### Frontend Developer  
-**Symblink Technologies**  
-2018 – 2018
-
-- HTML, CSS, JavaScript development
-- Responsive websites
-- UI improvements
-- Cross-browser fixes
+> *100+ web apps shipped · 5+ React Native apps in production · 10K+ app downloads*
 
 ---
 
-## 📱 Projects
+### GitHub Stats
 
-### LongLive
-Health and wellness platform focused on mental and physical health.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=srq95&show_icons=true&theme=github_dark&hide_border=true&bg_color=00000000&count_private=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=srq95&show_icons=true&theme=default&hide_border=true&bg_color=00000000&count_private=true" />
+  <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=srq95&show_icons=true&theme=default&hide_border=true&count_private=true" />
+</picture>
 
-Tech:
-React • Next.js • Node.js
-
----
-
-### Vision2Eye
-
-Eyewear eCommerce platform with virtual try-on experience.
-
-Tech:
-React • Next.js • Node.js
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=srq95&layout=compact&theme=github_dark&hide_border=true&bg_color=00000000" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=srq95&layout=compact&theme=default&hide_border=true&bg_color=00000000" />
+  <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=srq95&layout=compact&theme=default&hide_border=true" />
+</picture>
 
 ---
 
-### Zaio
-
-Coding education platform.
-
-Tech:
-React • Next.js
-
----
-
-### Shadowbey
-
-Startup product development platform.
-
-Tech:
-Next.js • Node.js • MongoDB
-
----
-
-### Sellerspry
-
-Amazon marketing platform.
-
-Tech:
-React • Node.js
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=srq95&" />
-
-</p>
-
----
-
-## 📫 Contact
-
-Email:
-shariqshahid905@gmail.com
-
-LinkedIn:
-https://www.linkedin.com/in/shariq-shahid-front-end-engineer
-
-GitHub:
-https://github.com/srq95
-
----
-
-## ⚡ What I Focus On
-
-- Clean architecture
-- Performance
-- Reliable production code
-- Maintainable systems
-- Good UI/UX
-- Real-world problem solving
-
----
-
-## 🎯 Currently
-
-- Working as Senior Full Stack Developer
-- Building React & React Native apps
-- Improving system performance
+<sub>Pair Extraordinaire x2 · Pull Shark x2 · Quickdraw · YOLO</sub>
