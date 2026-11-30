@@ -50,7 +50,7 @@ career_highlights:
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=srq95&theme=algolia&no-frame=true&no-bg=true&column=3&margin-w=10&margin-h=10" width="100%" alt="Trophies" />
+<img src="https://github-profile-trophy-alpha.vercel.app/?username=srq95&theme=algolia&no-frame=true&no-bg=true&column=3&margin-w=10&margin-h=10&rank=SECRET,SSS,SS,S,AAA,AA,A" width="100%" alt="Trophies" />
 </div>
 
 </td>
