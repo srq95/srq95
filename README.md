@@ -33,7 +33,6 @@ experience: 8+ years
 currently_building:
   - AI-powered SaaS with RAG pipelines
   - LLM integrations (OpenAI + Claude)
-  - HIPAA-compliant telehealth systems
 
 career_highlights:
   web_apps_shipped: "100+"
