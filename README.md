@@ -224,14 +224,6 @@ career_highlights:
   <img alt="GitHub contributions over the last year" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=srq95&theme=tokyonight" width="100%" />
 </picture>
 
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=srq95&layout=compact&theme=github_dark&hide_border=true&bg_color=00000000&title_color=3b82f6" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=srq95&layout=compact&theme=default&hide_border=true&bg_color=00000000&title_color=3b82f6" />
-  <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=srq95&layout=compact&theme=github_dark&hide_border=true&bg_color=00000000&title_color=3b82f6" width="41%" />
-</picture>
-
 </div>
 
 <br/>
